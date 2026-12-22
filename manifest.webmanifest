@@ -1,1 +1,16 @@
-
+{
+  "name": "Phantom Life",
+  "short_name": "Phantom Life",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#171225",
+  "icons": [
+    {
+      "src": "./phantom-life-icon-square.jpg",
+      "sizes": "1080x1080",
+      "type": "image/jpg",
+      "purpose": "any"
+    }
+  ]
+}
